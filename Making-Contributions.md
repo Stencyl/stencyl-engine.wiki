@@ -20,7 +20,7 @@ Contributors whose pull requests are accepted into the main branch will be credi
 
 ## How can I help?
 
-TODO - List out areas that need help.
+[Read this page](https://github.com/Stencyl/stencyl-engine/wiki/Areas-that-need-help)
 
 ## Legal Stuff
 
