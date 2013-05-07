@@ -40,26 +40,42 @@ Actors are game objects. Every actor is associated with a Box2D body, a set of a
 
 Behaviors are configurable, reusable components that add logic to Actors or Scenes.
 
+### The Game Loop
+
+(Talk about the order of execution)
+
 
 ## Key Files (relative to Source/)
 
 These are the files that you're most likely to edit or view.
 
-[GLOBAL]
+### GLOBAL
 * Universal.hx - Entry point for a game. Sets up the screen / scaling options.
 * com/stencyl/Engine.hx - Holds the "game loop" and is the center for pretty much everything.
 * com/stencyl/Data.hx - Controls initial loading of data.
 * com/stencyl/Input.hx - Controls all user input.
 
-[BEHAVIORS]
+### BEHAVIORS
 * com/stencyl/behavior/Script.hx - Holds the public API for all behaviors.
 * com/stencyl/graphics/G.hx - The custom drawing API.
 
-[KEY MODELS]
+### KEY MODELS
 * com/stencyl/models/Actor.hx - The Actor class.
 * com/stencyl/models/SoundChannel.hx - Controls Sound playback. Relevant for those tackling sound problems/deficiencies.
 
 
-## Data Formats
+## Data Formats (as of Stencyl 3.0)
 
-TODO
+Data formats are relative to what the game engine sees. This may differ slightly from what Stencyl sees in a "source" project.
+
+Stencyl stores its game data primarily in XML. These are the files you'll find.
+
+* Assets/data/game.xml - Properties, controls, groups, game attributes, atlases and other game-wide data.
+* Assets/data/behaviors.xml - General behavior properties. 
+* Assets/data/resources.xml - Properties for all game resources.
+* Assets/data/scenes.xml - Scene listing.
+* Assets/data/scene-[SCENEID].scn - Scene terrain data.
+* Assets/data/scene-[SCENEID].txt - Scene terrain data (for HTML5).
+* Assets/data/scene-[SCENEID].xml - All data for a scene except terrain.
+
+For Stencyl 3.x and beyond, we'd like to break up the data into more individual files in order to make it more fault tolerant and shareable.
