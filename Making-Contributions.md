@@ -16,7 +16,7 @@ If you're unfamiliar with Pull Requests, [view this page](https://help.github.co
 
 ## Will contributors be credited?
 
-Contributors whose pull requests are accepted into the main branch will be credited in our application’s credits. At our discretion, very prolific contributors will be gifted with licenses, increased exposure in the credits and other perks.
+Contributors whose pull requests are accepted into the main branch will be credited on our Github page. At our discretion, prolific contributors may be gifted with licenses, mention in the application's own credits and other perks.
 
 ## How can I help?
 
