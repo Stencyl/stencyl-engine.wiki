@@ -72,7 +72,17 @@ Outside a step, here's what happens for each FRAME of the game loop.
 
 ### Rendering and Scaling
 
-TODO
+Graphics in Stencyl games must adapt to a wide variety of formats from web/desktop to iOS and Android devices.
+
+To do this, we have our users import graphics at "4x" the base resolution by default. From that, we generate sets of "1x", "1.5X", and "2x" graphics. When a game is loaded up, it checks the device type and screen resolution in order to choose the proper graphics set to draw with.
+
+In effect, this allows a game to be designed in logical "point" units as opposed to physical "pixel" units. In layman's terms, the user always designs for "1x" and with only one small exception (4" iOS devices such as iPhone 5), doesn't care about what happens on an end user's device.
+
+If for whatever reason, it must be known what the current scale is, this can be obtained by grabbing this constant.
+
+```
+Engine.SCALE
+```
 
 
 ## Key Files (relative to Source/)
