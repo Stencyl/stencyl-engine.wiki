@@ -42,7 +42,37 @@ Behaviors are configurable, reusable components that add logic to Actors or Scen
 
 ### The Game Loop
 
-(Talk about the order of execution)
+Stencyl attempts to run every game at 60 FPS from a graphics rendering perspective. Game logic actually runs in fixed steps of 10ms (equivalent to 100 FPS) in order to get the physics engine to run predictably. This leads to some frames having more steps than others. Excess time is carried over to the following frame.
+
+Games can abuse (modify) the step duration to alter the game's perceived speed. [Quantum Corps](http://www.stencyl.com/game/play/18381) is an example of this.
+
+Here's the order in which things execute within one STEP of the game loop.
+
+* Update Tweens
+* Mark physics objects as on/off screen
+* Update Mouse / Trigger Mouse Events
+* Update / Trigger Timed Tasks (do later, do every N seconds)
+* Update Keyboard / Trigger Keyboard Events
+* Native Mobile Events
+* Update Physics
+* Update Regions
+* Synchronize Animations
+* Update Actors
+* Update Animated Tiles
+* Update Transitions
+* Update Camera
+* Poll Input (Mouse, Keyboard)
+
+Outside a step, here's what happens for each FRAME of the game loop.
+
+* Step the game an appropriate number of times.
+* Remove dead/recycled actors.
+* Draw.
+
+
+### Rendering and Scaling
+
+TODO
 
 
 ## Key Files (relative to Source/)
@@ -77,5 +107,7 @@ Stencyl stores its game data primarily in XML. These are the files you'll find.
 * Assets/data/scene-[SCENEID].scn - Scene terrain data.
 * Assets/data/scene-[SCENEID].txt - Scene terrain data (for HTML5).
 * Assets/data/scene-[SCENEID].xml - All data for a scene except terrain.
+
+The best way to learn the internals is to peek at the source of the data format readers, rather than trying to pick apart the files themselves. These are located under the com/stencyl/io package.
 
 For Stencyl 3.x and beyond, we'd like to break up the data into more individual files in order to make it more fault tolerant and shareable.
