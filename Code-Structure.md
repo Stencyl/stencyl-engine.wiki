@@ -1,6 +1,6 @@
 ## Introduction
 
-Stencyl's engine is written on top of NME, a popular Haxe library that replicates the Flash API. In order to understand the engine, it helps to know Haxe or ActionScript 3.
+Stencyl's engine is written on top of OpenFL, a popular Haxe framework that replicates the Flash API. In order to understand the engine, it helps to know Haxe or ActionScript 3.
 
 Stencyl is heavily reliant on Box2D, a popular physics library used in many games.
 
@@ -120,4 +120,4 @@ Stencyl stores its game data primarily in XML. These are the files you'll find.
 
 The best way to learn the internals is to peek at the source of the data format readers, rather than trying to pick apart the files themselves. These are located under the com/stencyl/io package.
 
-For Stencyl 3.x and beyond, we'd like to break up the data into more individual files in order to make it more fault tolerant and shareable.
+For the future, we'd like to break up the data into more individual files in order to make it more fault tolerant and shareable.
