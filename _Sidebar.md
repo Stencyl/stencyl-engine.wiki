@@ -1,1 +1,1 @@
-[Scene Format](https://github.com/Stencyl/stencyl-engine/wiki/Scene-Format)
+[File Formats](https://github.com/Stencyl/stencyl-engine/wiki/File-Formats)
