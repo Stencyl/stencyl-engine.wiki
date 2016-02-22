@@ -7,7 +7,7 @@ Extensions add native mobile functionality to Stencyl via OpenFL's extensions me
 Requirements
 ==============
 
-* Haxe 3.0.1 (http://www.haxe.org)
+* [Haxe 3.2.0](http://www.haxe.org/)
 * For iOS extensions, you'll need a Mac and Xcode (with Command Line Tools).
 * For Android extensions, you'll need the Java JDK.
 
