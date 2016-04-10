@@ -1,6 +1,6 @@
 ### High Priority
 
- Our focus on fixing bugs and stabilizing the app. This is what we and our users believe is our best course of action.
+ Our main focus is on fixing bugs and stabilizing the app. This is what we and our users believe is our best course of action.
 
 
 
