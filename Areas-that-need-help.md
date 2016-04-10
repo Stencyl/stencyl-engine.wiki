@@ -1,9 +1,8 @@
 ### High Priority
 
-Our highest priority right now is getting mobile support further stabilized. Here are specifics.
+ Our focus on fixing bugs and stabilizing the app. This is what we and our users believe is our best course of action.
 
 
-* We're always looking to improve the performance & reduce the memory footprint
 
 
 ### Quick Links
