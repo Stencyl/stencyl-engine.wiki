@@ -13,3 +13,11 @@
 * [Stencyl Suggestion Box](http://community.stencyl.com/index.php/board,50.0.html)
 * [Issue Tracker Suggestions Box](http://community.stencyl.com/index.php?project=1;area=issues;tracker=feature)
 * [Extension Ideas](http://community.stencyl.com/index.php/board,70.0.html)
+
+## Wanted (Extension Requests)
+
+
+Title | Name (on Stencyl.com) | Description | Extra Votes | Notes |
+--- | --- | --- | --- | ---- |
+[Skeletal Animation](http://community.stencyl.com/index.php/topic,26183.0.html) | Jon | Support skeletal animations created in Spine and Spriter | --- | ---
+In app browser for Windows| Donni11 | In app browser ; users can view webpages in the windows game  |--- | A extension is [available for IOS and Android](http://community.stencyl.com/index.php/topic,38900.0.html)
