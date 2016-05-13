@@ -26,3 +26,12 @@ haxelib run hxcpp Build.xml -Diphoneos -DHXCPP_ARMV7
 ```
 
 After building an extension, if you wish to push the extension into your Stencyl install, run build-stencyl as detailed in the main README.
+
+
+## Wanted (Extension Requests)
+
+
+Title | Name (on Stencyl.com) | Description | Notes |
+--- | --- | --- | --- | ---- |
+[Skeletal Animation](http://community.stencyl.com/index.php/topic,26183.0.html) | Jon | Support skeletal animations created in Spine and Spriter | --- | ---
+In app browser for Windows| Donni11 | In app browser ; users can view webpages in the windows game  |--- | A extension is [available for IOS and Android](http://community.stencyl.com/index.php/topic,38900.0.html)
