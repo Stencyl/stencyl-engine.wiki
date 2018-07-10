@@ -46,16 +46,6 @@ A runlength is a continuous sequence of the same tile (same tileset ID, same til
 
 ***
 
-**0.png**
-- this is a 120x90 thumbnail of the scene
-
-***
-
-**0.txt**
-- this is a text representation of the above binary data, but it's only used in the currently disabled HTML5 export. It's okay to ignore this.
-
-***
-
 **0.xml**
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
